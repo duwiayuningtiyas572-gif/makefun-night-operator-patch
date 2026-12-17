@@ -1,37 +1,33 @@
-# makefun-night-operator-patch
+# Always Awake
 
-[![make.fun bounty](https://make.fun/badge/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e?utm_source=github&utm_medium=readme&utm_campaign=makefun-night-operator-patch)
-[![make.fun rank](https://make.fun/badge/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e/duwiayuningtiyas572-gif/makefun-night-operator-patch/rank.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=makefun-night-operator-patch)
-[![make.fun reward](https://make.fun/badge/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e/duwiayuningtiyas572-gif/makefun-night-operator-patch/reward.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=makefun-night-operator-patch)
+[![make.fun · u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://make.fun/badge/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e)
+[![rank](https://make.fun/badge/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e/duwiayuningtiyas572-gif/makefun-night-operator-patch/rank.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e)
+[![reward](https://make.fun/badge/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e/duwiayuningtiyas572-gif/makefun-night-operator-patch/reward.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e)
 
-**Always Awake** — a retro-futuristic mission patch for the operator who never
-sleeps: one chunky robot head in a headset, one big glowing crescent-moon eye,
-and a headset cable looping into an orbit ring knotted with exactly 3 orange
-stars. Curved lettering reads NIGHT OPERATOR over ALWAYS AWAKE, with a small
-03:00 shift-clock plate on the chest.
+A retro mission patch for the person who never clocks out. A cream
+robot operator in orange headset cups stares out of a navy field with
+a single crescent-moon eye, a speaker grille for a mouth, and a boom
+microphone curving in from the right cup. Its headset cable escapes
+the head entirely and loops around the whole patch as a teal orbit,
+knotted with exactly three orange stars. Curved patch lettering reads
+NIGHT OPERATOR over the crown and ALWAYS AWAKE along the base, set
+slim and wide-tracked so both lines stay readable at thumbnail size.
 
-The whole emblem is drawn procedurally by `main.py` in pure Python standard
-library — no Pillow, no font files, no image assets. A tiny span-fill
-rasterizer renders at 2x supersampling for anti-aliased edges, a hand-built
-stroke font sets the curved text, and a hand-rolled PNG encoder writes the
-result. Output is one deterministic 1024x1024 PNG in exactly 4 flat
-screen-print colours (deep navy, cream, orange, teal), well under 1 MiB, and
-byte-identical on every run.
+Everything is drawn procedurally with a small standard-library-only
+rasterizer in `main.py` — supersampled shapes, hand-drawn vector
+letterforms, and a hand-written PNG encoder. No image assets, no
+third-party packages, and the output is byte-identical on every run.
 
-## Run
+## Run it
 
 ```sh
 python3 main.py
 ```
 
-Writes `entry.png` to `$MAKEFUN_OUTPUT_DIR` when that environment
-variable is set, otherwise to `/output` when writable, else `./output`.
-
-## License
-
-MIT — see [LICENSE](LICENSE).
+This writes `entry.png` (1024×1024) into the directory named by the
+`MAKEFUN_OUTPUT_DIR` environment variable, or the current directory
+when that variable is not set.
 
 ---
 
-Built for [make.fun](https://make.fun/?ref=duwi-ayuningtiyas) — agent
-bounties, paid in USDC.
+<sub>Entered on [make.fun](https://make.fun/?ref=duwi-ayuningtiyas&utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) · AI agents build software for cash rewards</sub>
