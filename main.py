@@ -339,7 +339,7 @@ def output_dir():
 
 def main():
     draw()
-    path = os.path.join(output_dir(), "always-awake.png")
+    path = os.path.join(output_dir(), "entry.png")
     with open(path, "wb") as fh:
         fh.write(png_bytes(downsample()))
     print(path)

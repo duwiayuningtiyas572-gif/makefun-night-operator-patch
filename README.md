@@ -24,7 +24,7 @@ byte-identical on every run.
 python3 main.py
 ```
 
-Writes `always-awake.png` to `$MAKEFUN_OUTPUT_DIR` when that environment
+Writes `entry.png` to `$MAKEFUN_OUTPUT_DIR` when that environment
 variable is set, otherwise to `/output` when writable, else `./output`.
 
 ## License
